@@ -1,3 +1,6 @@
+2026-12-19 v0.5.3
+* Replaced eval with strip to address security issue 15
+
 2026-02-25 v0.5.2:
 * Added support for Python3.12 https://github.com/pandas-dev/pandas/issues/57500
 
