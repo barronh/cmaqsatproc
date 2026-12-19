@@ -109,11 +109,11 @@ def griddesc(griddesc_txt):
         if _l.strip() not in ("''", "' '", "")
     ]
     for name, defn in zip(reallines[0:-1:2], reallines[1::2]):
-        name = eval(name)
+        name = name.strip('\'" \t')  # remove any quotes and whitespace
         values = defn.split()
         if "'" in defn:
             gddefn = dict(zip(_gdattrkeys, values))
-            gddefn['PRJNAME'] = eval(gddefn['PRJNAME'])
+            gddefn['PRJNAME'] = gddefn['PRJNAME'].strip('\'" \t')
             gddefn['GDNAM'] = name
             gddefn['XORIG'] = float(gddefn['XORIG'])
             gddefn['YORIG'] = float(gddefn['YORIG'])
