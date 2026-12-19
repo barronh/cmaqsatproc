@@ -74,7 +74,7 @@ from . import readers
 from . import cmaq
 from . import drivers
 
-__version__ = '0.5.2'
+__version__ = '0.5.3'
 
 reader_dict = readers.reader_dict
 open_ioapi = cmaq.open_ioapi
